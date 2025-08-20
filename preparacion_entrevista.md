@@ -83,29 +83,6 @@
 
 ---
 
-### ❓ **Preguntas para la Entrevista**
-
-#### **Preguntas Generales**
-- ¿Por qué estás interesado en trabajar en una tienda de abarrotes?
-- ¿Cómo tu experiencia como ingeniero en telecomunicaciones puede beneficiar a nuestro negocio?
-- ¿Qué sabes sobre la empresa Super Soto?
-- ¿Por qué decidiste mudarte a México y específicamente a Zacatecas?
-- ¿Cómo te adaptas a trabajar en un ambiente comercial diferente al industrial?
-
-#### **Preguntas Técnicas Específicas**
-- ¿Tienes experiencia con sistemas de refrigeración comercial?
-- ¿Cómo diagnosticarías una falla en un sistema de videovigilancia?
-- ¿Qué conocimientos tienes sobre sistemas POS (Point of Sale) y equipos de cobro?
-- ¿Has trabajado con sistemas de energía eléctrica comercial?
-- ¿Cómo manejarías el mantenimiento preventivo de equipos electrónicos en una tienda?
-- ¿Qué experiencia tienes con motores eléctricos y sistemas de refrigeración?
-
-#### **Preguntas sobre Experiencia Laboral**
-- Cuéntanos sobre tu experiencia previa más relevante para este puesto
-- ¿Has trabajado en mantenimiento de equipos electrónicos?
-- ¿Tienes experiencia resolviendo problemas técnicos bajo presión?
-- ¿Cómo organizas el mantenimiento de múltiples equipos?
-- ¿Has supervisado instalaciones eléctricas anteriormente?
 
 ### 📝 **Respuestas Preparadas - Preguntas sobre Experiencia Laboral**
 
